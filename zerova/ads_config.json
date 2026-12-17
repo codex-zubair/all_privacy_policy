@@ -6,13 +6,15 @@
   "preConnectInterstitial": true,
   "postDisconnectInterstitial": true,
   "rewarded": true,
-  "welcomeRewardHours": 24,
-  "rewardHours": 6,
-  "maxRewardsPerDay": 8,
-  "adFreeBankCapHours": 48,
-  "minSecondsBetweenInterstitials": 60,
+  "welcomeRewardHours": 12,
+  "rewardHours": 12,
+  "maxRewardsPerDay": 1,
+  "adFreeBankCapHours": 12,
+  "minSecondsBetweenInterstitials": 90,
   "maxInterstitialsPerDay": 0,
   "noticeText": "",
   "noticeUrl": "",
-  "splitTunnelEnabled": true
+  "splitTunnelEnabled": true,
+  "appOpenInterstitial": true,
+  "sessionEndInterstitial": true
 }
